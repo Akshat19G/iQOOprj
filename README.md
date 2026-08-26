@@ -2,55 +2,69 @@
 
 ### Don't Just Detect. Understand. Protect.
 
-> **AI-powered emergency intelligence built into the smartphone.**
+**iQOO Hackathon Project · Team CraxxCode**
 
-**iQOO Hackathon Project** · **Team CraxxCode**
-
-**Team Members:** Akshat · Gauri · Kaushal
+**Team:** Akshat · Gauri · Kaushal
 
 ---
 
-## 🚨 The Problem
+## 🚨 About the Project
 
-Traditional emergency applications depend on one critical assumption:
+**iQOO Guardian** is a software-only, AI-powered emergency safety companion that transforms the smartphone into an intelligent safety system.
 
-> **The user must be able to press the SOS button.**
+Instead of depending only on a manual SOS button, Guardian combines smartphone signals such as:
 
-But during a real emergency, the user may be:
+- 📱 Motion
+- 📷 Camera
+- 🎙️ Audio
+- 📍 Location
+- 🗣️ User response
+- 🔋 Device status
+
+to understand whether a situation may actually be an emergency.
+
+### Core Philosophy
+
+> **"We don't detect events. We understand situations."**
+
+---
+
+## 💡 The Problem
+
+Traditional SOS systems generally require the user to manually ask for help.
+
+But during an accident or emergency, the user may be:
 
 - Unconscious
 - Injured
 - Disoriented
 - Unable to reach their phone
-- Unable to manually request help
+- Unable to press an SOS button
 
-The smartphone is already with the user.
+The smartphone is already with the user and contains sensors capable of providing valuable context.
 
-### So why can't the phone understand when something is wrong?
+### Our question:
+
+> **What if the smartphone could understand that something unusual was happening?**
 
 ---
 
-## 💡 Our Solution
-
-**iQOO Guardian** is a software-only AI safety companion that uses the smartphone's existing capabilities to understand potentially dangerous situations.
-
-Instead of relying on a single trigger, Guardian combines multiple signals:
+## 🧠 How Guardian Works
 
 ```text
-Motion
-   +
-Camera
-   +
-Audio
-   +
-Location
-   ↓
-Context-Aware AI
-   ↓
-Emergency Confidence
-   ↓
-User Verification
-   ↓
-Guardian Mode
-   ↓
-Emergency Response
+Motion + Camera + Audio + Location
+                ↓
+        Contextual Analysis
+                ↓
+       Emergency Confidence
+                ↓
+          "Are you okay?"
+                ↓
+       ┌────────┴────────┐
+       ↓                 ↓
+   I'M OKAY           NEED HELP /
+       ↓              NO RESPONSE
+   Resolved                ↓
+                     Guardian Mode
+                           ↓
+                Emergency Response
