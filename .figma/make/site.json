@@ -1,0 +1,10 @@
+{
+  "description": "Enables users to create and customize digital projects effortlessly with intuitive tools designed for both beginners and professionals.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
